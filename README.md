@@ -9,6 +9,10 @@
 
 This build gives Virtual Desktop a chance to reconnect if the headset disappears at startup. It retries the existing session and offers a SteamVR fallback.
 
+[![Launcher preview from 0.1.39. The current build is 0.1.44.](assets/launcher.png)](assets/launcher.png)
+
+*Launcher preview from 0.1.39. The current build is 0.1.44.*
+
 ### Getting started
 
 Connect your headset to the PC, run the launcher and choose **Practice with Bot**. For Virtual Desktop, select **Auto** if VDXR is the Windows default, or select **Virtual Desktop (VDXR) only**. Check the runtime shown below the title.
